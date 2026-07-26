@@ -1,0 +1,18 @@
+
+/Users/amjad/llama.cpp/build/bin/llama-server \
+--model /Users/amjad/.lmstudio/models/Qwen/Qwen3.5-9B/Qwen3.5-9B-UD-Q8_K_XL.gguf \
+--n-gpu-layers -1 \
+--batch-size 512 \
+--flash-attn on \
+--ctx-size 16384 \
+--host 0.0.0.0 \
+--port 8000 
+
+/Users/user1/llama.cpp/build/bin/llama-server \
+--model /path/to/gguf/model.gguf \
+--n-gpu-layers -1 \
+--ctx-size 16384 \
+--batch-size 512 \
+--threads 8 \
+--host 0.0.0.0 \
+--port 8000
